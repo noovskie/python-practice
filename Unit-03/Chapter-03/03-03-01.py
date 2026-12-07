@@ -1,4 +1,8 @@
-for days in range(15, 0, -1):
-    print(f"{days} days till holidays!")
+n = int(input())
 
-print("Happy holidays!")
+if n == 2: 
+    for n in range(n):
+        print('meow', end=' ')
+else: 
+    for n in range(n):
+        print('meow')

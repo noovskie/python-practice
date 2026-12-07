@@ -1,7 +1,9 @@
-C = int(input())
-factorial = 1
+A = int(input())
+B = int(input())
+K = int(input())
+for cat in range(A, B + 1, K):
+    print(cat)
 
-for i in range(1, C + 1):
-    factorial *= i
 
-print(factorial)
+
+
